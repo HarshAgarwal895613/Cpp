@@ -137,6 +137,51 @@
 //     return 0;
 // }
 
+// code for calculating area of circle using class and object
+// #include<iostream>
+// using namespace std;
+// class circle
+// {
+//     public:
+//     void area(float r)
+//     {
+//         float area = 3.14 * r * r;
+//         cout<<"Area of circle: "<<area<<endl;
+//     }
+// };
+// int main()
+// {
+//     circle c1;
+//     float radius;
+//     cout<<"Enter radius of circle: ";
+//     cin>>radius;
+//     c1.area(radius);
+//     return 0;
+// }
 
-
-
+// code for book details using class and object
+// #include<iostream>
+// using namespace std;
+// class book{
+//     public:
+//     void display(string name, string author, int price)
+//     {
+//         cout<<"Book name: "<<name<<endl;
+//         cout<<"Author name: "<<author<<endl;
+//         cout<<"Price: "<<price<<endl;
+//     }
+// };
+// int main()
+// {
+//     book b1;
+//     string name, author;
+//     int price;
+//     cout<<"Enter book name: ";
+//     getline(cin,name);
+//     cout<<"Enter author name: ";
+//     getline(cin,author);
+//     cout<<"Enter price: ";
+//     cin>>price;
+//     b1.display(name,author,price);
+//     return 0;
+// }
