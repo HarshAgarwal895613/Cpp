@@ -1,0 +1,142 @@
+// making star pattern
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cin>>n;
+//     int i =0;
+//     int j=0;
+//     for (i=0;i<n+1;i++)
+//     {
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     for (i=n+1;i>0;i--)
+//     {
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     return 0;   
+// }
+
+// program to take student details and display them
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     string name;
+//     int roll;
+//     string sec;
+//     string dep;
+//     int marks1;
+//     int marks2;
+//     int marks3;
+//     int total = marks1 + marks2 + marks3;
+//     int avg = total/3;
+//     float cgpa;
+//     cout<<"Enter name: ";
+//     getline(cin,name);
+//     cout<<"Enter roll number: ";
+//     cin>>roll;
+//     cout<<"Enter section: ";
+//     cin>>sec;
+//     cout<<"Enter department: ";
+//     cin>>dep;
+//     cout<<"Enter marks of subject 1: ";
+//     cin>>marks1;
+//     cout<<"Enter marks of subject 2: ";
+//     cin>>marks2;
+//     cout<<"Enter marks of subject 3: ";
+//     cin>>marks3;
+//     cout<<"Enter CGPA: ";
+//     cin>>cgpa;    
+//     cout<<"------------ Details ------------"<<endl;
+//     cout<<"---  -> Name: "<<name <<endl;
+//     cout<<"---  -> Roll number: "<<roll<<endl;
+//     cout<<"---  -> Section: "<<sec<<endl;
+//     cout<<"---  -> Department: "<<dep<<endl;
+//     cout<<"---  -> Marks in subject 1: "<<marks1<<endl;
+//     cout<<"---  -> Marks in subject 2: "<<marks2<<endl;
+//     cout<<"---  -> Marks in subject 3: "<<marks3<<endl;
+//     cout<<"---  -> Total marks: "<<total<<endl;
+//     cout<<"---  -> Average marks: "<<avg<<endl;
+//     cout<<"---  -> CGPA: "<<cgpa<<endl;
+//     return 0;
+// }
+
+//public and private access specifiers in c++ 
+// #include<iostream>
+// using namespace std;
+// class Student
+// {
+//     private:
+//     int rollNo;
+//     string name;
+//     public:
+//     void setData(int r, string n)
+//     {
+//         rollNo = r;
+//         name = n;
+//     }
+//     void Display()
+//     {
+//         cout<<"Roll number: "<<rollNo<<endl;
+//         cout<<"Name: "<<name<<endl;
+//     }
+// };
+// int main()
+// {
+//     Student s1;
+//     s1.setData(01,"Harsh Agarwal");
+//     s1.Display();
+//     return 0;
+// }
+
+// public and private access specifiers in c++ with bank account example
+// #include<iostream>
+// using namespace std;
+// class BankAccount
+// {
+//     private:
+//     int accountNumber;
+//     string accountHolderName;
+//     float balance;
+//     public:
+//     void setData(int accNum, string accHolderName, float bal,int withdrawalAmount)
+//     {
+//         accountNumber = accNum;
+//         accountHolderName = accHolderName;
+//         balance = bal-withdrawalAmount;
+//     }
+//     void Display()
+//     {
+//         cout<<"Account Number: "<<accountNumber<<endl;
+//         cout<<"Account Holder Name: "<<accountHolderName<<endl;
+//             if (balance < 0)
+//             {
+//                 cout<<"Balance: "<<balance<<" insufficient funds"<<endl;
+//             }
+//             else
+//             {
+//                 cout<<"Balance: "<<balance<<endl;
+//             }        
+//     }
+// };
+// int main()
+// {
+//     BankAccount b1;
+//     b1.setData(123456, "Harsh Agarwal", 10000.50, 5000);
+//     b1.Display();
+//     return 0;
+// }
+
+
+
+
