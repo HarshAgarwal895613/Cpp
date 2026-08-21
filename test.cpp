@@ -26,6 +26,9 @@
 //     return 0;   
 // }
 
+
+
+
 // program to take student details and display them
 // #include<iostream>
 // using namespace std;
@@ -71,6 +74,9 @@
 //     return 0;
 // }
 
+
+
+
 //public and private access specifiers in c++ 
 // #include<iostream>
 // using namespace std;
@@ -98,6 +104,10 @@
 //     s1.Display();
 //     return 0;
 // }
+
+
+
+
 
 // public and private access specifiers in c++ with bank account example
 // #include<iostream>
@@ -137,6 +147,9 @@
 //     return 0;
 // }
 
+
+
+
 // code for calculating area of circle using class and object
 // #include<iostream>
 // using namespace std;
@@ -158,6 +171,10 @@
 //     c1.area(radius);
 //     return 0;
 // }
+
+
+
+
 
 // code for book details using class and object
 // #include<iostream>
@@ -186,6 +203,9 @@
 //     return 0;
 // }
 
+
+
+
 // code for student details using structure
 // #include<iostream>
 // using namespace std;
@@ -206,3 +226,160 @@
 //     cout<<"Marks: "<<s1.marks<<endl;
 //     return 0;
 // }
+
+
+
+
+// code for union
+// #include<iostream>
+// using namespace std;
+// union Student
+// {
+//     int i;
+//     float f;
+// };
+// int main()
+// {
+//     Student s;
+//     cout<<"Union Demonstrative"<<endl;
+//     s.i = 10;
+//     cout<<"\nAfter storing integer"<<endl;
+//     cout<<s.i<<endl;
+//     s.f = 3.14;
+//     cout<<"\nAfter storing float"<<endl;
+//     cout<<s.i<<endl;
+//     cout<<"\nTrying to access s.i again:"<<endl;
+//     cout<<s.i<<endl;
+//     cout<<"Memory Address"<<endl;
+//     cout<<"Addresss of s:"<<&s<<endl;
+//     cout<<"Addresss of s.i:"<<&s.i<<endl;
+//     cout<<"Addresss of s.f:"<<&s.f<<endl;
+//     return 0;
+// }
+
+
+
+
+// making of reverse star pattern
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cin>>n;
+//     int i =0;
+//     int j=0;
+//     for (i=0;i<n+1;i++)
+//     {
+//         for(j=i;j<n*2-i;j++)
+//         {
+//             cout<<" "; 
+//         }
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     for(i=n-1;i>0;i--)
+//     {
+//         for(j=i;j<n*2-i;j++)
+//         {
+//             cout<<" "; 
+//         }
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     return 0;
+// }
+
+
+//  making star pattern with spaces
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cin>>n;
+//     int i =0;
+//     int j=0;
+//     for (i=0;i<n+1;i++)
+//     {
+//         for(j=0;j<n*2-i;j++)
+//         {
+//             cout<<" "; 
+//         }
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     for(i=n-1;i>0;i--)
+//     {
+//         for(j=0;j<n*2-i;j++)
+//         {
+//             cout<<" "; 
+//         }
+//         for(j=0;j<i;j++)
+//         {
+//             cout<<"* "; 
+//         }
+//         cout<<endl;
+//     }
+//     return 0;
+// }
+
+
+// we unable to store a string in using union because union can only store one value at a time and string is a complex data type. So, we can use structure to store string values. Here is an example of using structure to store student name.
+// #include<iostream>
+// using namespace std;
+// struct Student
+// {
+// string name;   
+// };
+// int main()
+// {
+//     Student s;
+//     cout<<"Enter name: ";
+//     getline(cin,s.name);
+//     cout<<"Name: "<<s.name<<endl;
+//     return 0;
+// }
+
+
+
+#include<iostream>
+using namespace std;
+class Shop{
+    private:
+    int itemId;
+    int itemPrice;
+    string itemName;
+    public:
+    void setData(int id, int price, string name)
+    {
+        itemId = id;
+        itemPrice = price;
+        itemName = name;
+    }
+    void Display()
+    {
+        cout<<"Item ID: "<<itemId<<endl;
+        cout<<"Item Price: "<<itemPrice<<endl;
+        cout<<"Item Name: "<<itemName<<endl;
+    }
+};
+int main()
+{
+    Shop s1;
+    s1.setData(1, 100, "Pen");
+    s1.Display();
+    s1.setData(2, 200, "Pencil");
+    s1.Display();
+    return 0;
+}
+
